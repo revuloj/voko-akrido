@@ -45,6 +45,7 @@ r(ŝovinism,subst,'1').
 r(ŝovel,tr,*).
 r(ŝov,tr,*).
 r(ŝotr,subst,+).
+r(ŝotiŝ,subst,+).
 r(ŝot,tr,+).
 r(ŝose,subst,'3').
 r(ŝos,subst,+).
@@ -58,6 +59,7 @@ r(ŝmir,tr,*).
 r(ŝmink,tr,+).
 r(ŝmac,tr,*).
 r(ŝlos,tr,*).
+r(ŝliĥt,subst,+).
 r(ŝlim,subst,*).
 r(ŝlif,tr,+).
 r(ŝlemil,subst,+).
@@ -166,7 +168,10 @@ r(ĵabutikab,subst,+).
 r(ĵabot,subst,+).
 r(ĥronik,adj,+).
 r(ĥromosom,subst,+).
+r(ĥromofor,subst,+).
+r(ĥromatografi,subst,+).
 r(ĥrom,subst,+).
+r(ĥoroid,subst,+).
 r(ĥoreografi,subst,+).
 r(ĥoreograf,subst,+).
 r(ĥore,subst,+).
@@ -253,6 +258,7 @@ r(ĝarter,subst,+).
 r(ĝarden,subst,*).
 r(ĝangal,subst,+).
 r(ĝajn,subst,+).
+r(ĝain,subst,+).
 r(ĉuvaŝ,subst,'10').
 r(ĉurask,subst,+).
 r(ĉur,subst,+).
@@ -400,6 +406,8 @@ r(vulv,subst,'9').
 r(vultur,subst,*).
 r(vultu,adj,+).
 r(vulp,best,*).
+r(vulkanologi,subst,+).
+r(vulkanolog,subst,+).
 r(vulkaniz,tr,+).
 r(vulkan,subst,*).
 r(vulgar,adj,'1').
@@ -516,6 +524,7 @@ r(viking,subst,'10').
 r(viki,subst,+).
 r(vikari,subst,*).
 r(vigvam,subst,+).
+r(vign,subst,+).
 r(vigl,adj,*).
 r(vigil,ntr,+).
 r(vifi,subst,+).
@@ -675,6 +684,7 @@ r(valor,tr,*).
 r(valon,subst,'10').
 r(valkiri,subst,+).
 r(valiz,subst,*).
+r(valin,subst,+).
 r(valid,adj,'4').
 r(valerianac,subst,+).
 r(valerian,subst,+).
@@ -708,6 +718,7 @@ r(uzanc,subst,+).
 r(uz,tr,*).
 r(uvul,subst,+).
 r(uvertur,subst,'1').
+r(uve,subst,+).
 r(uv,subst,+).
 r(utopi,subst,'1').
 r(util,adj,*).
@@ -926,6 +937,7 @@ r(trial,subst,+).
 r(trezor,subst,*).
 r(tret,tr,'9').
 r(tres,subst,+).
+r(treonin,subst,+).
 r(tren,tr,*).
 r(tremp,tr,*).
 r(tremol,subst,*).
@@ -1123,6 +1135,7 @@ r(tibi,subst,*).
 r(tibetologi,subst,+).
 r(tibetolog,subst,+).
 r(tiar,subst,'2').
+r(tiabendazol,subst,+).
 r(teŭton,subst,+).
 r(teŭg,subst,+).
 r(teĥnologi,subst,+).
@@ -1288,6 +1301,7 @@ r(team,subst,+).
 r(teac,subst,+).
 r(te,subst,*).
 r(taŭz,tr,+).
+r(taŭtomer,subst,+).
 r(taŭtologi,subst,+).
 r(taŭrotrag,subst,+).
 r(taŭr,subst,+).
@@ -1312,6 +1326,7 @@ r(tars,subst,+).
 r(tarok,subst,'2').
 r(tarif,tr,'1').
 r(tardigrad,subst,+).
+r(tard,adv,+).
 r(tarantul,subst,'2').
 r(tarantel,subst,'2').
 r(tarantas,subst,+).
@@ -1364,6 +1379,7 @@ r(talent,subst,*).
 r(talasemi,subst,+).
 r(talar,subst,+).
 r(talant,subst,+).
+r(talam,subst,+).
 r(taktik,subst,'1').
 r(takt,subst,'1').
 r(taksusac,subst,+).
@@ -1408,6 +1424,8 @@ r(taban,subst,*).
 r(tabak,subst,*).
 r(tab,subst,+).
 r(ta,subst,+).
+r(sĥistosom,subst,+).
+r(sĥem,subst,+).
 r(svop,subst,+).
 r(svis,subst,'10').
 r(sving,tr,*).
@@ -1565,6 +1583,7 @@ r(strand,subst,+).
 r(strab,ntr,*).
 r(stov,subst,+).
 r(stotink,subst,+).
+r(stor,subst,+).
 r(stopl,subst,'3').
 r(stop,tr,+).
 r(stomp,tr,+).
@@ -1592,6 +1611,7 @@ r(stigmat,subst,+).
 r(stigm,subst,+).
 r(stift,subst,+).
 r(stif,pref,+).
+r(steĥiometri,subst,+).
 r(stevi,subst,+).
 r(steven,subst,+).
 r(stevard,subst,+).
@@ -1631,6 +1651,7 @@ r(stencil,tr,+).
 r(stele,subst,+).
 r(stelari,subst,+).
 r(stel,subst,*).
+r(stekiometri,subst,+).
 r(steg,tr,+).
 r(steb,tr,*).
 r(stearin,subst,'1').
@@ -1812,6 +1833,7 @@ r(solidar,adj,'1').
 r(solidag,subst,+).
 r(solid,adj,'2').
 r(solfeĝ,subst,+).
+r(solenoid,subst,+).
 r(solen,tr,*).
 r(soleed,subst,+).
 r(solecism,subst,'2').
@@ -1907,6 +1929,7 @@ r(sklav,subst,*).
 r(skizofreni,subst,+).
 r(skiz,tr,*).
 r(skit,subst,+).
+r(skistosom,subst,+).
 r(skist,subst,+).
 r(skism,subst,'1').
 r(skirp,subst,+).
@@ -1973,6 +1996,7 @@ r(sirok,subst,+).
 r(siring,subst,*).
 r(siren,subst,'1').
 r(sipaj,subst,+).
+r(sinĥron,adj,+).
 r(sinusit,subst,+).
 r(sinus,subst,+).
 r(sinu,subst,+).
@@ -2078,6 +2102,7 @@ r(sezon,subst,*).
 r(sezam,subst,+).
 r(sevrug,best,'2').
 r(sever,adj,*).
+r(sev,subst,+).
 r(seton,subst,+).
 r(setl,verb,+).
 r(setari,subst,+).
@@ -2101,7 +2126,9 @@ r(serpent,subst,*).
 r(serp,subst,+).
 r(seroz,subst,+).
 r(serotonin,subst,+).
+r(serologi,subst,+).
 r(serioz,adj,*).
+r(serin,subst,+).
 r(serigrafi,subst,+).
 r(serif,subst,+).
 r(seri,subst,*).
@@ -2362,6 +2389,7 @@ r(ruz,adj,*).
 r(rutin,subst,'1').
 r(ruterfordi,subst,+).
 r(ruteni,subst,+).
+r(ruten,subst,+).
 r(rutac,subst,+).
 r(rut,subst,'1').
 r(rusulac,subst,+).
@@ -2481,6 +2509,7 @@ r(rism,subst,'1').
 r(risk,tr,*).
 r(riproĉ,tr,*).
 r(ripoz,ntr,*).
+r(riport,subst,+).
 r(ripet,tr,*).
 r(ripar,tr,'1').
 r(rip,subst,*).
@@ -2511,6 +2540,7 @@ r(rigard,tr,*).
 r(rig,tr,+).
 r(rifuĝ,ntr,*).
 r(rifuz,tr,*).
+r(rift,subst,+).
 r(rif,subst,*).
 r(rid,tr,*).
 r(ricin,subst,'1').
@@ -2651,6 +2681,7 @@ r(reklam,tr,'1').
 r(rek,subst,+).
 r(rejs,subst,+).
 r(rehabilit,tr,+).
+r(regurgit,verb,+).
 r(regulator,subst,+).
 r(regul,subst,*).
 r(regres,ntr,+).
@@ -3359,6 +3390,7 @@ r(piruet,ntr,+).
 r(piroz,subst,*).
 r(piroteknik,subst,+).
 r(pirol,subst,*).
+r(piroklast,subst,+).
 r(pirog,subst,+).
 r(pirit,subst,*).
 r(pirimidin,subst,+).
@@ -3373,6 +3405,7 @@ r(pir,subst,*).
 r(pips,subst,*).
 r(piprujac,subst,+).
 r(pipr,tr,*).
+r(pipet,subst,+).
 r(piperac,subst,+).
 r(pip,subst,*).
 r(pioĉ,subst,'4').
@@ -3408,6 +3441,7 @@ r(piktogram,subst,+).
 r(piksel,subst,!).
 r(piko,pref,+).
 r(piknik,subst,'9').
+r(pikl,subst,+).
 r(piked,subst,*).
 r(pik,tr,*).
 r(pigr,tr,+).
@@ -3485,6 +3519,7 @@ r(perkal,subst,+).
 r(perk,best,*).
 r(peritone,subst,*).
 r(peristil,subst,'2').
+r(peristalt,subst,+).
 r(periskop,subst,'9').
 r(peripl,subst,+).
 r(peripeti,subst,+).
@@ -3666,8 +3701,10 @@ r(pariet,subst,+).
 r(pari,subst,+).
 r(parget,subst,*).
 r(parfum,tr,*).
+r(parenĥim,subst,+).
 r(parentez,subst,*).
 r(parent,subst,+).
+r(parenkim,subst,+).
 r(parenc,subst,*).
 r(pare,subst,+).
 r(pardon,tr,*).
@@ -4007,6 +4044,7 @@ r(oksid,subst,'4').
 r(oksalidac,subst,+).
 r(oksalid,subst,+).
 r(okr,subst,+).
+r(okluzi,subst,+).
 r(okcitan,subst,'10').
 r(okcipital,subst,+).
 r(okcipit,subst,+).
@@ -4054,6 +4092,7 @@ r(obtuz,adj,'3').
 r(obturator,subst,+).
 r(obstrukc,tr,*).
 r(obstin,adj,*).
+r(obstetrik,subst,+).
 r(obstakl,tr,'8').
 r(obskurantism,subst,+).
 r(obskur,adj,+).
@@ -4113,6 +4152,7 @@ r(notic,subst,+).
 r(notari,subst,*).
 r(notaci,subst,+).
 r(not,tr,*).
+r(nostok,subst,+).
 r(nostalgi,subst,'1').
 r(norveg,subst,'8').
 r(normand,subst,+).
@@ -4161,6 +4201,7 @@ r(niob,subst,+).
 r(ninĵa,subst,+).
 r(ninĵ,subst,+).
 r(ninĝ,subst,+).
+r(ninhidrin,subst,+).
 r(nimfeac,subst,+).
 r(nimfe,subst,+).
 r(nimf,subst,'1').
@@ -4414,6 +4455,7 @@ r(moren,subst,+).
 r(mordent,subst,+).
 r(mord,tr,*).
 r(morbil,subst,*).
+r(morbid,adj,+).
 r(morb,subst,+).
 r(moratori,subst,+).
 r(moral,subst,'1').
@@ -4610,7 +4652,9 @@ r(mikroskop,subst,'2').
 r(mikrosekc,tr,+).
 r(mikroorganism,subst,+).
 r(mikroond,subst,+).
+r(mikron,subst,+).
 r(mikrometr,subst,'2').
+r(mikrolitr,subst,+).
 r(mikrokredit,subst,+).
 r(mikrokosm,subst,+).
 r(mikroklimat,subst,+).
@@ -4628,6 +4672,7 @@ r(mikro,pref,+).
 r(mikoz,subst,+).
 r(mikoriz,subst,+).
 r(mikologi,subst,+).
+r(mikobakteri,subst,+).
 r(mikad,subst,+).
 r(migren,subst,+).
 r(migr,ntr,*).
@@ -4657,6 +4702,7 @@ r(metropoliten,subst,+).
 r(metropolit,subst,+).
 r(metropol,subst,'2').
 r(metronom,subst,'2').
+r(metrologi,subst,+).
 r(metro,subst,+).
 r(metrik,subst,'2').
 r(metret,subst,+).
@@ -4679,6 +4725,7 @@ r(metempsikoz,subst,'2').
 r(metatez,subst,+).
 r(metatars,subst,+).
 r(metastaz,subst,+).
+r(metastabil,adj,+).
 r(metasekvoj,subst,+).
 r(metapsiki,subst,+).
 r(metanol,subst,+).
@@ -5008,7 +5055,7 @@ r(makro,subst,+).
 r(maklur,subst,+).
 r(makler,ntr,*).
 r(makis,subst,+).
-r(makiavel,adj,+).
+r(makiavel,pers,+).
 r(maket,subst,+).
 r(makedon,subst,'10').
 r(makaroni,subst,'1').
@@ -5156,6 +5203,7 @@ r(lobeli,subst,+).
 r(lob,subst,'4').
 r(liĉi,subst,+).
 r(lizosom,subst,+).
+r(lizin,subst,+).
 r(livre,subst,*).
 r(livid,subst,+).
 r(livi,subst,+).
@@ -5284,6 +5332,7 @@ r(levrel,subst,+).
 r(levkoj,subst,*).
 r(levjatan,subst,+).
 r(levitaci,verb,+).
+r(levistik,subst,+).
 r(levier,subst,+).
 r(levid,subst,+).
 r(lev,tr,*).
@@ -5416,11 +5465,13 @@ r(lampir,subst,*).
 r(lampion,subst,+).
 r(lamp,subst,*).
 r(laminari,subst,+).
+r(lamin,verb,+).
 r(lamiac,subst,+).
 r(lami,subst,+).
 r(lament,ntr,'4').
 r(lamen,subst,'4').
 r(lamelibrank,subst,+).
+r(lamel,subst,+).
 r(lambrekin,subst,+).
 r(lamblioz,subst,+).
 r(lambdaciz,subst,+).
@@ -5442,6 +5493,7 @@ r(lak,tr,*).
 r(laik,subst,'3').
 r(lagun,subst,'2').
 r(lagri,subst,+).
+r(lagranĝian,subst,+).
 r(lagr,subst,+).
 r(lagop,subst,+).
 r(lag,subst,*).
@@ -5475,6 +5527,7 @@ r(kvint,subst,'1').
 r(kvino,subst,+).
 r(kvik,verb,+).
 r(kviet,adj,*).
+r(kvidiĉ,subst,+).
 r(kveta,pref,+).
 r(kvestor,subst,'2').
 r(kvest,verb,+).
@@ -5536,6 +5589,7 @@ r(kursor,subst,+).
 r(kursiv,subst,'1').
 r(kurs,subst,'1').
 r(kuron,subst,+).
+r(kurling,subst,+).
 r(kurkum,subst,+).
 r(kurkulied,subst,+).
 r(kurkuli,subst,+).
@@ -5564,6 +5618,7 @@ r(kungfu,subst,+).
 r(kumulus,subst,+).
 r(kumis,subst,+).
 r(kumin,subst,'2').
+r(kumarin,subst,+).
 r(kuman,subst,+).
 r(kulturologi,subst,+).
 r(kultur,tr,'1').
@@ -5608,6 +5663,7 @@ r(ksi,subst,+).
 r(kseres,subst,+).
 r(ksenon,subst,+).
 r(ksenofobi,subst,+).
+r(ksantin,subst,+).
 r(kruĉ,subst,*).
 r(kruzad,subst,+).
 r(krut,adj,*).
@@ -5634,6 +5690,7 @@ r(kron,subst,+).
 r(kromosom,subst,'9').
 r(kromolitografi,subst,+).
 r(kromofotografi,subst,+).
+r(kromofor,subst,+).
 r(kromleĥ,subst,+).
 r(kromi,subst,+).
 r(kromatografi,subst,+).
@@ -5800,6 +5857,7 @@ r(kortizon,subst,+).
 r(kortizol,subst,+).
 r(kortisol,subst,!).
 r(kortik,subst,+).
+r(kortez,adj,+).
 r(korteks,subst,+).
 r(kort,subst,*).
 r(korset,subst,'1').
@@ -5815,6 +5873,7 @@ r(koronavirus,subst,+).
 r(koron,subst,+).
 r(korolari,subst,+).
 r(korol,subst,'4').
+r(koroid,subst,+).
 r(korod,tr,+).
 r(kornusac,subst,+).
 r(kornus,subst,+).
@@ -5848,6 +5907,7 @@ r(korduroj,subst,+).
 r(kordov,subst,+).
 r(kordon,subst,+).
 r(kordob,subst,+).
+r(kordiler,subst,+).
 r(kord,subst,*).
 r(korbel,subst,+).
 r(korb,subst,*).
@@ -5886,6 +5946,7 @@ r(konvers,ntr,+).
 r(konvent,subst,+).
 r(konvenci,subst,'2').
 r(konven,ntr,*).
+r(konvekt,tr,+).
 r(konveks,adj,'2').
 r(konvalesk,verb,+).
 r(konval,subst,*).
@@ -6291,6 +6352,8 @@ r(klezmer,subst,+).
 r(klerikal,adj,!).
 r(klerik,subst,+).
 r(kler,adj,*).
+r(kleptomani,subst,+).
+r(kleptokrati,subst,+).
 r(klepsidr,subst,+).
 r(klementin,subst,+).
 r(klematit,subst,+).
@@ -6310,6 +6373,7 @@ r(klavicen,subst,+).
 r(klavecen,subst,+).
 r(klavcen,subst,+).
 r(klav,tr,*).
+r(klast,subst,+).
 r(klasik,adj,'1').
 r(klasifik,tr,'3').
 r(klas,tr,*).
@@ -6415,6 +6479,7 @@ r(kelner,subst,*).
 r(kelk,adj,*).
 r(kelidoni,subst,+).
 r(kel,subst,*).
+r(kekĉi,subst,+).
 r(keks,subst,+).
 r(kejl,subst,'8').
 r(keirant,subst,+).
@@ -6589,6 +6654,7 @@ r(kardan,subst,+).
 r(kardamom,subst,+).
 r(kardamin,subst,+).
 r(kard,subst,*).
+r(karcinom,subst,+).
 r(karcer,subst,'1').
 r(karburator,subst,+).
 r(karbur,adj,+).
@@ -6941,6 +7007,7 @@ r(izomorfi,subst,+).
 r(izomorf,adj,+).
 r(izometri,subst,+).
 r(izomer,subst,+).
+r(izoleŭcin,subst,+).
 r(izol,tr,*).
 r(izoglos,subst,+).
 r(izocel,adj,+).
@@ -7087,6 +7154,7 @@ r(inhal,tr,+).
 r(ingven,subst,*).
 r(ingredienc,subst,'6').
 r(ingot,subst,+).
+r(ingest,verb,+).
 r(ing,suf,*).
 r(infuzori,subst,+).
 r(infuz,tr,*).
@@ -7307,6 +7375,8 @@ r(homomorfi,subst,+).
 r(homolog,adj,+).
 r(homogen,adj,+).
 r(homofobi,subst,+).
+r(homeostazi,subst,+).
+r(homeostat,subst,+).
 r(homeopati,subst,'1').
 r(homeopat,subst,'7').
 r(homeomorfi,subst,+).
@@ -7445,6 +7515,7 @@ r(hidrarg,subst,*).
 r(hidrant,subst,+).
 r(hidrangeac,subst,+).
 r(hidr,subst,'2').
+r(hidatid,subst,+).
 r(hidalg,subst,+).
 r(hid,adj,+).
 r(hibrid,subst,+).
@@ -7464,6 +7535,7 @@ r(heteroseksual,adj,+).
 r(heteropter,subst,+).
 r(heterogen,adj,+).
 r(heterodoks,adj,+).
+r(heterocikl,subst,+).
 r(hetajr,subst,+).
 r(hes,subst,+).
 r(hers,subst,+).
@@ -7511,6 +7583,7 @@ r(hematit,subst,+).
 r(helvelac,subst,+).
 r(helvel,subst,+).
 r(help,tr,*).
+r(helmint,subst,+).
 r(helm,subst,+).
 r(helium,subst,+).
 r(heliotrop,subst,'2').
@@ -7572,6 +7645,7 @@ r(harpi,subst,'2').
 r(harpal,subst,+).
 r(harp,tr,*).
 r(harnis,subst,+).
+r(harnes,subst,+).
 r(harmonium,subst,'2').
 r(harmonik,subst,'2').
 r(harmoni,subst,'1').
@@ -8297,6 +8371,7 @@ r(flus,subst,+).
 r(fluoresk,ntr,+).
 r(fluor,subst,+).
 r(fluktu,ntr,+).
+r(fluks,subst,+).
 r(fluid,adj,*).
 r(flug,ntr,*).
 r(flu,ntr,*).
@@ -8420,6 +8495,7 @@ r(fier,adj,*).
 r(fidel,adj,*).
 r(fid,tr,*).
 r(fibul,subst,+).
+r(fibroz,subst,+).
 r(fibrom,subst,+).
 r(fibrin,subst,+).
 r(fibran,subst,+).
@@ -8871,6 +8947,7 @@ r(endoskelet,subst,+).
 r(endos,tr,+).
 r(endorfin,subst,+).
 r(endoplasm,subst,+).
+r(endonim,subst,+).
 r(endomorfi,subst,+).
 r(endokrinologi,subst,+).
 r(endokrinolog,subst,+).
@@ -8933,6 +9010,7 @@ r(emajl,tr,*).
 r(elzevir,subst,+).
 r(elokvent,adj,*).
 r(elokuci,subst,+).
+r(elkavator,subst,+).
 r(elizi,tr,'1').
 r(elitr,subst,+).
 r(elit,subst,+).
@@ -8953,10 +9031,10 @@ r(elektronik,subst,'8').
 r(elektron,subst,+).
 r(elektromobil,subst,+).
 r(elektrometr,subst,+).
-r(elektromagnet,subst,+).
 r(elektroliz,tr,+).
 r(elektrolit,subst,+).
 r(elektrokut,tr,+).
+r(elektroforez,subst,+).
 r(elektrofor,subst,+).
 r(elektrod,subst,+).
 r(elektriz,verb,+).
@@ -9066,6 +9144,7 @@ r(ekskoriaci,tr,+).
 r(ekskomunik,tr,'2').
 r(ekskluziv,tr,'2').
 r(eksklud,verb,+).
+r(eksklav,subst,+).
 r(eksklamaci,subst,+).
 r(eksklam,subst,+).
 r(ekscitator,subst,+).
@@ -9169,6 +9248,7 @@ r(dun,subst,+).
 r(dumping,subst,+).
 r(dumdum,subst,+).
 r(dukt,subst,+).
+r(dukdalb,subst,+).
 r(dukat,subst,'1').
 r(duk,subst,*).
 r(dugong,best,+).
@@ -9207,6 +9287,7 @@ r(drednaŭt,subst,+).
 r(draŝ,tr,*).
 r(draĵ,subst,+).
 r(draĥm,subst,+).
+r(draĝe,subst,+).
 r(dravid,subst,'10').
 r(drat,subst,'8').
 r(drast,adj,'9').
@@ -9477,6 +9558,7 @@ r(diabetologi,subst,+).
 r(diabetolog,subst,+).
 r(diabet,subst,'2').
 r(di,subst,*).
+r(deŭteron,subst,+).
 r(deŭteri,subst,+).
 r(deĵor,ntr,*).
 r(deĉifr,tr,*).
@@ -9703,6 +9785,7 @@ r(citiz,subst,+).
 r(citar,subst,+).
 r(citadel,subst,'1').
 r(cit,tr,*).
+r(cisticerk,subst,+).
 r(cistern,subst,'3').
 r(cistac,subst,+).
 r(cist,subst,+).
@@ -9741,6 +9824,7 @@ r(cimbal,subst,*).
 r(cimati,subst,+).
 r(cim,subst,*).
 r(cilindr,subst,'1').
+r(ciliar,subst,+).
 r(cili,subst,+).
 r(cikut,subst,'1').
 r(cikori,subst,*).
@@ -9772,13 +9856,14 @@ r(cibol,subst,+).
 r(cibet,subst,+).
 r(cibernetik,subst,+).
 r(cian,subst,+).
-r(ci,pron,*).
+r(ci,tr,*).
 r(cezur,subst,+).
 r(cezi,subst,+).
 r(cetrari,subst,+).
 r(cetoni,subst,+).
 r(ceter,adj,*).
 r(cetac,subst,+).
+r(cestod,subst,+).
 r(cervik,subst,+).
 r(cerved,subst,+).
 r(cerv,best,*).
@@ -9787,6 +9872,7 @@ r(cerumen,subst,+).
 r(cert,adj,*).
 r(cerkopiteked,subst,+).
 r(cerkopitek,best,+).
+r(cerkari,subst,+).
 r(ceri,subst,+).
 r(cerezin,subst,+).
 r(ceremoni,subst,'1').
@@ -9859,6 +9945,7 @@ r(butler,subst,+).
 r(butik,subst,*).
 r(buter,subst,*).
 r(bute,best,+).
+r(butanol,subst,+).
 r(bust,subst,'1').
 r(busprit,subst,+).
 r(bus,subst,+).
@@ -9941,6 +10028,7 @@ r(broĉ,subst,'1').
 r(brov,subst,*).
 r(brosm,best,+).
 r(bros,tr,*).
+r(bronĥit,subst,+).
 r(bronz,tr,*).
 r(bronkit,subst,'2').
 r(bronk,subst,'2').
@@ -9956,6 +10044,7 @@ r(briĝ,subst,+).
 r(briz,subst,+).
 r(brit,subst,'9').
 r(brioĉ,subst,+).
+r(briozo,subst,+).
 r(brindz,subst,+).
 r(briliant,subst,*).
 r(brilantin,subst,+).
@@ -10033,6 +10122,7 @@ r(bonsaj,subst,+).
 r(bonob,subst,+).
 r(bonifik,subst,+).
 r(bong,subst,+).
+r(bonbon,subst,+).
 r(bon,adj,*).
 r(bombon,subst,*).
 r(bombinator,subst,+).
@@ -10522,6 +10612,8 @@ r(atlas,subst,'8').
 r(atlas,subst,'2').
 r(ating,tr,*).
 r(atest,tr,*).
+r(ateroskleroz,subst,+).
+r(aterom,subst,+).
 r(atent,tr,*).
 r(atend,tr,*).
 r(atenc,tr,*).
@@ -10683,6 +10775,7 @@ r(arhat,subst,+).
 r(argument,ntr,*).
 r(argonaŭt,subst,+).
 r(argon,subst,+).
+r(arginin,subst,+).
 r(argil,subst,*).
 r(argan,subst,+).
 r(arest,tr,*).
@@ -10928,6 +11021,7 @@ r(anakardi,subst,+).
 r(anagram,subst,'2').
 r(anagal,subst,'2').
 r(anafor,subst,+).
+r(anafilaksi,subst,+).
 r(anaerobi,adj,+).
 r(anabol,subst,+).
 r(anabaptist,subst,+).
@@ -10988,6 +11082,7 @@ r(amator,tr,'8').
 r(amas,subst,*).
 r(amarilidac,subst,+).
 r(amarilid,subst,+).
+r(amarantac,subst,+).
 r(amarant,subst,+).
 r(amar,adj,'4').
 r(amanit,subst,+).
@@ -11093,6 +11188,7 @@ r(albizi,subst,+).
 r(albin,subst,'4').
 r(albigens,subst,+).
 r(alberg,subst,+).
+r(albed,subst,+).
 r(albatros,best,+).
 r(alban,subst,'8').
 r(alb,subst,+).

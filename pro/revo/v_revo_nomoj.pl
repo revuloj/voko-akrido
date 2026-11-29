@@ -12,6 +12,7 @@ nr('Ŝil',subst,+).
 nr('Ŝikag',subst,+).
 nr('Ŝijaism',subst,+).
 nr('Ŝetland',subst,'10').
+nr('Ŝenŝji',subst,+).
 nr('Ŝenĵen',subst,+).
 nr('Ŝenjang',subst,+).
 nr('Ŝengen',subst,+).
@@ -19,9 +20,12 @@ nr('Ŝem',subst,'10').
 nr('Ŝekspir',subst,+).
 nr('Ŝav',subst,+).
 nr('Ŝari',subst,+).
+nr('Ŝanŝji',subst,+).
+nr('Ŝanŝi',subst,+).
 nr('Ŝanĥaj',subst,+).
 nr('Ŝanhaj',subst,'10').
 nr('Ŝandong',subst,+).
+nr('Ŝaanŝi',subst,+).
 nr('Ĵul',pers,+).
 nr('Ĵub',subst,+).
 nr('Ĵerzej',subst,+).
@@ -39,17 +43,25 @@ nr('Ĥaribd',subst,+).
 nr('Ĥanuk',subst,+).
 nr('Ĥam',subst,+).
 nr('Ĝoĉi',subst,+).
+nr('Ĝjilin',subst,+).
+nr('Ĝjangŝji',subst,+).
+nr('Ĝjangsu',subst,+).
 nr('Ĝingis',pers,+).
+nr('Ĝilin',subst,+).
 nr('Ĝid',subst,+).
 nr('Ĝibuti',subst,'10').
 nr('Ĝibut',subst,+).
 nr('Ĝibraltar',subst,'10').
+nr('Ĝeĝjang',subst,+).
+nr('Ĝeĝang',subst,+).
 nr('Ĝermanik',subst,+).
 nr('Ĝerald',pers,+).
 nr('Ĝenov',subst,+).
 nr('Ĝenev',subst,'10').
 nr('Ĝav',subst,+).
 nr('Ĝarkand',subst,+).
+nr('Ĝanŝi',subst,+).
+nr('Ĝansu',subst,+).
 nr('Ĝakart',subst,'10').
 nr('Ĝajpur',subst,+).
 nr('Ĉornobil',subst,+).
@@ -57,6 +69,7 @@ nr('Ĉongĉing',subst,+).
 nr('Ĉitagong',subst,+).
 nr('Ĉini',subst,+).
 nr('Ĉingis',pers,+).
+nr('Ĉinghaj',subst,+).
 nr('Ĉili',subst,'10').
 nr('Ĉikag',subst,'10').
 nr('Ĉeĥoslovaki',subst,+).
@@ -143,6 +156,7 @@ nr('Vaŝinton',subst,+).
 nr('Vaŝington',subst,*).
 nr('Vaĝrajan',subst,+).
 nr('Vatikan',subst,'10').
+nr('Vaterlo',subst,+).
 nr('Vat',pers,+).
 nr('Varsovi',subst,*).
 nr('Varn',subst,'10').
@@ -269,6 +283,7 @@ nr('Tartar',subst,+).
 nr('Tars',subst,+).
 nr('Tanzani',subst,'10').
 nr('Tantal',subst,+).
+nr('Tanganjik',subst,+).
 nr('Tanatos',subst,+).
 nr('Tampere',subst,'10').
 nr('Tamiz',subst,'10').
@@ -276,6 +291,7 @@ nr('Tamilnad',subst,+).
 nr('Talin',subst,+).
 nr('Tales',pers,+).
 nr('Tajvan',subst,'10').
+nr('Tajpej',subst,+).
 nr('Tajpe',subst,+).
 nr('Tahiti',subst,+).
 nr('Tade',pers,+).
@@ -410,7 +426,7 @@ nr('San-Paŭl',subst,+).
 nr('Samson',subst,+).
 nr('Samos',subst,+).
 nr('Samo',subst,'10').
-nr('Samir',subst,+).
+nr('Samir',pers,+).
 nr('Samg',subst,+).
 nr('Sambr',subst,+).
 nr('Samarkand',subst,'10').
@@ -427,6 +443,7 @@ nr('Sahar',subst,'10').
 nr('Sadam',pers,+).
 nr('Sad',subst,+).
 nr('Ruso',subst,+).
+nr('Rusj',subst,+).
 nr('Rusi',subst,+).
 nr('Rurik',pers,+).
 nr('Rumani',subst,+).
@@ -492,6 +509,7 @@ nr('Prusi',subst,+).
 nr('Provenc',subst,+).
 nr('Promete',subst,+).
 nr('Principe',subst,'10').
+nr('Priam',subst,+).
 nr('Pretori',subst,+).
 nr('Prag',subst,'10').
 nr('Pozidon',subst,+).
@@ -695,6 +713,7 @@ nr('Nasaŭ',subst,+).
 nr('Narcis',pers,+).
 nr('Napoleon',pers,+).
 nr('Napol',subst,'10').
+nr('Nanĉang',subst,+).
 nr('Nanĉan',subst,+).
 nr('Nant',subst,+).
 nr('Nankin',subst,+).
@@ -898,6 +917,7 @@ nr('London',subst,*).
 nr('Lome',subst,+).
 nr('Loglan',subst,+).
 nr('Ljubljan',subst,+).
+nr('Ljaŭning',subst,+).
 nr('Liĥtenŝtejn',subst,'10').
 nr('Litv',subst,+).
 nr('Litovi',subst,+).
@@ -925,6 +945,7 @@ nr('Librevil',subst,+).
 nr('Libi',subst,'8').
 nr('Liberi',subst,'8').
 nr('Liban',subst,'8').
+nr('Liaŭning',subst,+).
 nr('Lete',subst,+).
 nr('Let',subst,+).
 nr('Lesot',subst,'10').
@@ -971,6 +992,7 @@ nr('Kvirin',subst,+).
 nr('Kvinsland',subst,+).
 nr('Kuvajt',subst,'10').
 nr('Kuritib',subst,+).
+nr('Kuril',subst,+).
 nr('Kupidon',subst,+).
 nr('Kunming',subst,+).
 nr('Kulomb',pers,+).
@@ -1049,6 +1071,7 @@ nr('Kipr',subst,'10').
 nr('Kiot',subst,'10').
 nr('Kinŝas',subst,'10').
 nr('Kimri',subst,+).
+nr('Kilimanĝar',subst,+).
 nr('Kiliki',subst,+).
 nr('Kijiv',subst,+).
 nr('Kigali',subst,+).
@@ -1078,6 +1101,7 @@ nr('Kataluni',subst,+).
 nr('Kastor',subst,+).
 nr('Kaspi',subst,'10').
 nr('Kasiope',subst,+).
+nr('Kasandr',subst,+).
 nr('Kartveli',subst,+).
 nr('Kartum',subst,+).
 nr('Kartezi',pers,+).
@@ -1100,6 +1124,7 @@ nr('Kaprikorn',subst,+).
 nr('Kapitoli',subst,+).
 nr('Kapitol',subst,+).
 nr('Kapadoki',subst,+).
+nr('Kantoni',subst,+).
 nr('Kanton',subst,'10').
 nr('Kanti',pers,+).
 nr('Kantabri',subst,+).
@@ -1175,6 +1200,7 @@ nr('Januar',subst,*).
 nr('Jansen',subst,+).
 nr('Janikul',subst,+).
 nr('Jangzi',subst,+).
+nr('Jangce',subst,+).
 nr('Jang',subst,+).
 nr('Jamusukr',subst,+).
 nr('Jamajk',subst,'10').
@@ -1229,11 +1255,14 @@ nr('Ibadism',subst,+).
 nr('Ibadan',subst,+).
 nr('Huston',subst,+).
 nr('Husejn',pers,+).
+nr('Hus',pers,+).
 nr('Hungari',subst,+).
+nr('Hunan',subst,+).
 nr('Humbert',pers,+).
 nr('Hug',pers,+).
 nr('Hudson',subst,+).
 nr('Hubert',pers,+).
+nr('Hubej',subst,+).
 nr('Horus',subst,+).
 nr('Hormuz',subst,+).
 nr('Horaci',pers,+).
@@ -1281,15 +1310,19 @@ nr('Her',subst,+).
 nr('Henrik',pers,+).
 nr('Henriet',pers,*).
 nr('Henegovi',subst,+).
+nr('Henan',subst,+).
 nr('Helsink',subst,'10').
 nr('Helios',subst,+).
 nr('Heli',subst,+).
 nr('Helen',pers,+).
 nr('Hektor',pers,+).
 nr('Hekat',subst,+).
+nr('Hejlongĝjang',subst,+).
+nr('Hejlongĝang',subst,+).
 nr('Hefest',subst,+).
 nr('Hefej',subst,+).
 nr('Hedvig',pers,+).
+nr('Hebej',subst,+).
 nr('Havan',subst,'10').
 nr('Havaj',subst,'10').
 nr('Hasan',pers,+).
@@ -1318,6 +1351,7 @@ nr('Haloven',subst,+).
 nr('Halifaks',subst,+).
 nr('Halep',subst,+).
 nr('Halaĥ',subst,+).
+nr('Hajnan',subst,+).
 nr('Hajfong',subst,+).
 nr('Hajderabad',subst,+).
 nr('Haiti',subst,'10').
@@ -1326,12 +1360,18 @@ nr('Hag',subst,'10').
 nr('Hadrian',pers,+).
 nr('Hades',subst,+).
 nr('Habsburg',subst,+).
+nr('Gŭiĝoŭ',subst,+).
+nr('Gŭangdong',subst,+).
+nr('Gviĝoŭ',subst,+).
 nr('Gvine',subst,'8').
+nr('Gvejĝo',subst,+).
 nr('Gvatemal',subst,'8').
+nr('Gvangdong',subst,+).
 nr('Gvajan',subst,+).
 nr('Gvadelup',subst,'10').
 nr('Gustav',pers,+).
 nr('Guliver',subst,+).
+nr('Gujĝoŭ',subst,+).
 nr('Gujan',subst,'10').
 nr('Gugl',subst,+).
 nr('Gronland',subst,'10').
@@ -1386,6 +1426,7 @@ nr('Gaza',subst,+).
 nr('Gaston',pers,+).
 nr('Gaspar',pers,+).
 nr('Garon',subst,+).
+nr('Gansu',subst,+).
 nr('Ganimed',subst,+).
 nr('Gang',subst,'10').
 nr('Ganeŝ',subst,+).
@@ -1400,6 +1441,8 @@ nr('Gabriel',subst,+).
 nr('Gabon',subst,'10').
 nr('Gaberon',subst,+).
 nr('Fuĝoŭ',subst,+).
+nr('Fuĝjan',subst,+).
+nr('Fuĝen',subst,+).
 nr('Fukuŝim',subst,+).
 nr('Friul',subst,'10').
 nr('Fritaŭn',subst,+).
@@ -1442,7 +1485,7 @@ nr('Februar',subst,*).
 nr('Feb',subst,+).
 nr('Faŭst',pers,+).
 nr('Farenhejt',pers,+).
-nr('Farad',subst,+).
+nr('Farad',pers,+).
 nr('Fanar',subst,+).
 nr('Fajsalabad',subst,+).
 nr('Fabrici',pers,+).
@@ -1596,6 +1639,7 @@ nr('Cion',subst,+).
 nr('Cinda',subst,+).
 nr('Ciceron',pers,+).
 nr('Cibel',subst,+).
+nr('Ceŭt',subst,+).
 nr('Cezare',subst,+).
 nr('Cezar',pers,'10').
 nr('Ceres',subst,+).
@@ -1773,6 +1817,7 @@ nr('Aŝgabat',subst,+).
 nr('Aĥil',pers,+).
 nr('Aĥen',subst,+).
 nr('Azov',subst,+).
+nr('Azor',subst,+).
 nr('Azi',subst,'8').
 nr('Azeri',subst,+).
 nr('Azerbajĝan',subst,'10').
@@ -1818,6 +1863,7 @@ nr('Argonaŭt',subst,+).
 nr('Argentin',subst,'10').
 nr('Ares',subst,+).
 nr('Areopag',subst,+).
+nr('Arden',subst,+).
 nr('Aral',subst,+).
 nr('Aragon',subst,+).
 nr('April',subst,*).
@@ -1839,6 +1885,7 @@ nr('Anselm',pers,+).
 nr('Ann',pers,*).
 nr('Ankar',subst,+).
 nr('Anik',pers,+).
+nr('Anhuj',subst,+).
 nr('Angur',subst,+).
 nr('Angol',subst,'10').
 nr('Angli',subst,+).
@@ -1929,6 +1976,7 @@ nr_(ŝil,subst,+).
 nr_(ŝikag,subst,+).
 nr_(ŝijaism,subst,+).
 nr_(ŝetland,subst,'10').
+nr_(ŝenŝji,subst,+).
 nr_(ŝenĵen,subst,+).
 nr_(ŝenjang,subst,+).
 nr_(ŝengen,subst,+).
@@ -1936,9 +1984,12 @@ nr_(ŝem,subst,'10').
 nr_(ŝekspir,subst,+).
 nr_(ŝav,subst,+).
 nr_(ŝari,subst,+).
+nr_(ŝanŝji,subst,+).
+nr_(ŝanŝi,subst,+).
 nr_(ŝanĥaj,subst,+).
 nr_(ŝanhaj,subst,'10').
 nr_(ŝandong,subst,+).
+nr_(ŝaanŝi,subst,+).
 nr_(ĵul,pers,+).
 nr_(ĵub,subst,+).
 nr_(ĵerzej,subst,+).
@@ -1956,17 +2007,25 @@ nr_(ĥaribd,subst,+).
 nr_(ĥanuk,subst,+).
 nr_(ĥam,subst,+).
 nr_(ĝoĉi,subst,+).
+nr_(ĝjilin,subst,+).
+nr_(ĝjangŝji,subst,+).
+nr_(ĝjangsu,subst,+).
 nr_(ĝingis,pers,+).
+nr_(ĝilin,subst,+).
 nr_(ĝid,subst,+).
 nr_(ĝibuti,subst,'10').
 nr_(ĝibut,subst,+).
 nr_(ĝibraltar,subst,'10').
+nr_(ĝeĝjang,subst,+).
+nr_(ĝeĝang,subst,+).
 nr_(ĝermanik,subst,+).
 nr_(ĝerald,pers,+).
 nr_(ĝenov,subst,+).
 nr_(ĝenev,subst,'10').
 nr_(ĝav,subst,+).
 nr_(ĝarkand,subst,+).
+nr_(ĝanŝi,subst,+).
+nr_(ĝansu,subst,+).
 nr_(ĝakart,subst,'10').
 nr_(ĝajpur,subst,+).
 nr_(ĉornobil,subst,+).
@@ -1974,6 +2033,7 @@ nr_(ĉongĉing,subst,+).
 nr_(ĉitagong,subst,+).
 nr_(ĉini,subst,+).
 nr_(ĉingis,pers,+).
+nr_(ĉinghaj,subst,+).
 nr_(ĉili,subst,'10').
 nr_(ĉikag,subst,'10').
 nr_(ĉeĥoslovaki,subst,+).
@@ -2060,6 +2120,7 @@ nr_(vaŝinton,subst,+).
 nr_(vaŝington,subst,*).
 nr_(vaĝrajan,subst,+).
 nr_(vatikan,subst,'10').
+nr_(vaterlo,subst,+).
 nr_(vat,pers,+).
 nr_(varsovi,subst,*).
 nr_(varn,subst,'10').
@@ -2186,6 +2247,7 @@ nr_(tartar,subst,+).
 nr_(tars,subst,+).
 nr_(tanzani,subst,'10').
 nr_(tantal,subst,+).
+nr_(tanganjik,subst,+).
 nr_(tanatos,subst,+).
 nr_(tampere,subst,'10').
 nr_(tamiz,subst,'10').
@@ -2193,6 +2255,7 @@ nr_(tamilnad,subst,+).
 nr_(talin,subst,+).
 nr_(tales,pers,+).
 nr_(tajvan,subst,'10').
+nr_(tajpej,subst,+).
 nr_(tajpe,subst,+).
 nr_(tahiti,subst,+).
 nr_(tade,pers,+).
@@ -2327,7 +2390,7 @@ nr_('san-Paŭl',subst,+).
 nr_(samson,subst,+).
 nr_(samos,subst,+).
 nr_(samo,subst,'10').
-nr_(samir,subst,+).
+nr_(samir,pers,+).
 nr_(samg,subst,+).
 nr_(sambr,subst,+).
 nr_(samarkand,subst,'10').
@@ -2344,6 +2407,7 @@ nr_(sahar,subst,'10').
 nr_(sadam,pers,+).
 nr_(sad,subst,+).
 nr_(ruso,subst,+).
+nr_(rusj,subst,+).
 nr_(rusi,subst,+).
 nr_(rurik,pers,+).
 nr_(rumani,subst,+).
@@ -2409,6 +2473,7 @@ nr_(prusi,subst,+).
 nr_(provenc,subst,+).
 nr_(promete,subst,+).
 nr_(principe,subst,'10').
+nr_(priam,subst,+).
 nr_(pretori,subst,+).
 nr_(prag,subst,'10').
 nr_(pozidon,subst,+).
@@ -2612,6 +2677,7 @@ nr_(nasaŭ,subst,+).
 nr_(narcis,pers,+).
 nr_(napoleon,pers,+).
 nr_(napol,subst,'10').
+nr_(nanĉang,subst,+).
 nr_(nanĉan,subst,+).
 nr_(nant,subst,+).
 nr_(nankin,subst,+).
@@ -2815,6 +2881,7 @@ nr_(london,subst,*).
 nr_(lome,subst,+).
 nr_(loglan,subst,+).
 nr_(ljubljan,subst,+).
+nr_(ljaŭning,subst,+).
 nr_(liĥtenŝtejn,subst,'10').
 nr_(litv,subst,+).
 nr_(litovi,subst,+).
@@ -2842,6 +2909,7 @@ nr_(librevil,subst,+).
 nr_(libi,subst,'8').
 nr_(liberi,subst,'8').
 nr_(liban,subst,'8').
+nr_(liaŭning,subst,+).
 nr_(lete,subst,+).
 nr_(let,subst,+).
 nr_(lesot,subst,'10').
@@ -2888,6 +2956,7 @@ nr_(kvirin,subst,+).
 nr_(kvinsland,subst,+).
 nr_(kuvajt,subst,'10').
 nr_(kuritib,subst,+).
+nr_(kuril,subst,+).
 nr_(kupidon,subst,+).
 nr_(kunming,subst,+).
 nr_(kulomb,pers,+).
@@ -2966,6 +3035,7 @@ nr_(kipr,subst,'10').
 nr_(kiot,subst,'10').
 nr_(kinŝas,subst,'10').
 nr_(kimri,subst,+).
+nr_(kilimanĝar,subst,+).
 nr_(kiliki,subst,+).
 nr_(kijiv,subst,+).
 nr_(kigali,subst,+).
@@ -2995,6 +3065,7 @@ nr_(kataluni,subst,+).
 nr_(kastor,subst,+).
 nr_(kaspi,subst,'10').
 nr_(kasiope,subst,+).
+nr_(kasandr,subst,+).
 nr_(kartveli,subst,+).
 nr_(kartum,subst,+).
 nr_(kartezi,pers,+).
@@ -3017,6 +3088,7 @@ nr_(kaprikorn,subst,+).
 nr_(kapitoli,subst,+).
 nr_(kapitol,subst,+).
 nr_(kapadoki,subst,+).
+nr_(kantoni,subst,+).
 nr_(kanton,subst,'10').
 nr_(kanti,pers,+).
 nr_(kantabri,subst,+).
@@ -3092,6 +3164,7 @@ nr_(januar,subst,*).
 nr_(jansen,subst,+).
 nr_(janikul,subst,+).
 nr_(jangzi,subst,+).
+nr_(jangce,subst,+).
 nr_(jang,subst,+).
 nr_(jamusukr,subst,+).
 nr_(jamajk,subst,'10').
@@ -3146,11 +3219,14 @@ nr_(ibadism,subst,+).
 nr_(ibadan,subst,+).
 nr_(huston,subst,+).
 nr_(husejn,pers,+).
+nr_(hus,pers,+).
 nr_(hungari,subst,+).
+nr_(hunan,subst,+).
 nr_(humbert,pers,+).
 nr_(hug,pers,+).
 nr_(hudson,subst,+).
 nr_(hubert,pers,+).
+nr_(hubej,subst,+).
 nr_(horus,subst,+).
 nr_(hormuz,subst,+).
 nr_(horaci,pers,+).
@@ -3198,15 +3274,19 @@ nr_(her,subst,+).
 nr_(henrik,pers,+).
 nr_(henriet,pers,*).
 nr_(henegovi,subst,+).
+nr_(henan,subst,+).
 nr_(helsink,subst,'10').
 nr_(helios,subst,+).
 nr_(heli,subst,+).
 nr_(helen,pers,+).
 nr_(hektor,pers,+).
 nr_(hekat,subst,+).
+nr_(hejlongĝjang,subst,+).
+nr_(hejlongĝang,subst,+).
 nr_(hefest,subst,+).
 nr_(hefej,subst,+).
 nr_(hedvig,pers,+).
+nr_(hebej,subst,+).
 nr_(havan,subst,'10').
 nr_(havaj,subst,'10').
 nr_(hasan,pers,+).
@@ -3235,6 +3315,7 @@ nr_(haloven,subst,+).
 nr_(halifaks,subst,+).
 nr_(halep,subst,+).
 nr_(halaĥ,subst,+).
+nr_(hajnan,subst,+).
 nr_(hajfong,subst,+).
 nr_(hajderabad,subst,+).
 nr_(haiti,subst,'10').
@@ -3243,12 +3324,18 @@ nr_(hag,subst,'10').
 nr_(hadrian,pers,+).
 nr_(hades,subst,+).
 nr_(habsburg,subst,+).
+nr_(gŭiĝoŭ,subst,+).
+nr_(gŭangdong,subst,+).
+nr_(gviĝoŭ,subst,+).
 nr_(gvine,subst,'8').
+nr_(gvejĝo,subst,+).
 nr_(gvatemal,subst,'8').
+nr_(gvangdong,subst,+).
 nr_(gvajan,subst,+).
 nr_(gvadelup,subst,'10').
 nr_(gustav,pers,+).
 nr_(guliver,subst,+).
+nr_(gujĝoŭ,subst,+).
 nr_(gujan,subst,'10').
 nr_(gugl,subst,+).
 nr_(gronland,subst,'10').
@@ -3303,6 +3390,7 @@ nr_(gaza,subst,+).
 nr_(gaston,pers,+).
 nr_(gaspar,pers,+).
 nr_(garon,subst,+).
+nr_(gansu,subst,+).
 nr_(ganimed,subst,+).
 nr_(gang,subst,'10').
 nr_(ganeŝ,subst,+).
@@ -3317,6 +3405,8 @@ nr_(gabriel,subst,+).
 nr_(gabon,subst,'10').
 nr_(gaberon,subst,+).
 nr_(fuĝoŭ,subst,+).
+nr_(fuĝjan,subst,+).
+nr_(fuĝen,subst,+).
 nr_(fukuŝim,subst,+).
 nr_(friul,subst,'10').
 nr_(fritaŭn,subst,+).
@@ -3359,7 +3449,7 @@ nr_(februar,subst,*).
 nr_(feb,subst,+).
 nr_(faŭst,pers,+).
 nr_(farenhejt,pers,+).
-nr_(farad,subst,+).
+nr_(farad,pers,+).
 nr_(fanar,subst,+).
 nr_(fajsalabad,subst,+).
 nr_(fabrici,pers,+).
@@ -3513,6 +3603,7 @@ nr_(cion,subst,+).
 nr_(cinda,subst,+).
 nr_(ciceron,pers,+).
 nr_(cibel,subst,+).
+nr_(ceŭt,subst,+).
 nr_(cezare,subst,+).
 nr_(cezar,pers,'10').
 nr_(ceres,subst,+).
@@ -3690,6 +3781,7 @@ nr_(aŝgabat,subst,+).
 nr_(aĥil,pers,+).
 nr_(aĥen,subst,+).
 nr_(azov,subst,+).
+nr_(azor,subst,+).
 nr_(azi,subst,'8').
 nr_(azeri,subst,+).
 nr_(azerbajĝan,subst,'10').
@@ -3735,6 +3827,7 @@ nr_(argonaŭt,subst,+).
 nr_(argentin,subst,'10').
 nr_(ares,subst,+).
 nr_(areopag,subst,+).
+nr_(arden,subst,+).
 nr_(aral,subst,+).
 nr_(aragon,subst,+).
 nr_(april,subst,*).
@@ -3756,6 +3849,7 @@ nr_(anselm,pers,+).
 nr_(ann,pers,*).
 nr_(ankar,subst,+).
 nr_(anik,pers,+).
+nr_(anhuj,subst,+).
 nr_(angur,subst,+).
 nr_(angol,subst,'10').
 nr_(angli,subst,+).

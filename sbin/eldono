@@ -22,6 +22,11 @@ preparo)
         exit 1
     fi
     ;;
+radikoj)
+    # aktualigi radikaron el Revo
+    bin/xml_download.sh
+    bin/revo_radikoj.sh    
+    ;;
 etikedo)
     echo "Provizante la aktualan staton per etikedo (git tag) v${eldono}"
     echo "kaj puŝante tiun staton al la centra deponejo"

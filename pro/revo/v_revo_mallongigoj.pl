@@ -141,6 +141,8 @@ mlg('FM').
 mlg('MD').
 mlg('IMF').
 mlg('MC').
+mlg('PC').
+mlg('SP').
 mlg('MZ').
 mlg('LDN').
 mlg('UN').
